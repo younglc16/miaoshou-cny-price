@@ -1,0 +1,11 @@
+{
+ "manifest_version":3,
+ "name":"妙手人民币售价",
+ "version":"1.0.0",
+ "description":"在妙手 TikTok 热销榜的原价下显示人民币参考价。",
+ "permissions":["storage"],
+ "host_permissions":["https://open.er-api.com/*"],
+ "background":{"service_worker":"rates.js"},
+ "content_scripts":[{"matches":["https://erp.91miaoshou.com/common/selecting_products_tiktok*"],"js":["price.js"]}],
+ "action":{"default_popup":"info.html"}
+}
